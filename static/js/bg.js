@@ -18,11 +18,11 @@ function initNodes() {
 function spawnPacket() { if(links.length===0)return; const link=links[Math.floor(Math.random()*links.length)]; const isCritical=Math.random()<0.08; packets.push({link,t:0,speed:rand(0.002,0.006),fwd:Math.random()<0.5,color:isCritical?'rgba(255,80,100,0.85)':'rgba(255,77,94,0.8)'}); }
 let frame=0; const statusTexts=['ONLINE','FIREWALL: ACTIVE','ENCRYPTION: AES-256','PACKETS: 0 LOSS','TLS 1.3','THREAT LEVEL: LOW','NODES: SECURE']; let statusIdx=0;
 function draw() {
-  const W=canvas.width,H=canvas.height; ctx.fillStyle='#0d0a0c'; ctx.fillRect(0,0,W,H);
-  const gStep=50; ctx.strokeStyle='rgba(220,60,76,0.055)'; ctx.lineWidth=0.5;
+  const W=canvas.width,H=canvas.height; const bgG=ctx.createRadialGradient(W/2,H*0.45,0,W/2,H*0.45,Math.max(W,H)*0.75); bgG.addColorStop(0,'#2a0b12'); bgG.addColorStop(0.55,'#170609'); bgG.addColorStop(1,'#0a0305'); ctx.fillStyle=bgG; ctx.fillRect(0,0,W,H);
+  const gStep=50; ctx.strokeStyle='rgba(255,77,94,0.07)'; ctx.lineWidth=0.5;
   for(let x=0;x<W;x+=gStep){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
   for(let y=0;y<H;y+=gStep){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
-  const vg=ctx.createRadialGradient(W/2,H/2,H*0.2,W/2,H/2,H*0.85); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(0,0,0,0.55)'); ctx.fillStyle=vg; ctx.fillRect(0,0,W,H);
+  const vg=ctx.createRadialGradient(W/2,H/2,H*0.2,W/2,H/2,H*0.85); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(8,0,3,0.5)'); ctx.fillStyle=vg; ctx.fillRect(0,0,W,H);
   for(const g of glyphs){ctx.save();ctx.globalAlpha=g.alpha;ctx.fillStyle='#ff4d5e';ctx.font=`${g.size}px 'Courier New', monospace`;ctx.fillText(g.char,g.x,g.y);ctx.restore();g.y+=g.vy;if(g.y>H+30){g.y=-30;g.x=rand(0,W);g.char=GLYPHS[Math.floor(Math.random()*GLYPHS.length)];}}
   for(const lk of links){const a=nodes[lk.a],b=nodes[lk.b];const alpha=Math.max(0,1-lk.d/160)*0.55;ctx.strokeStyle=`rgba(255,77,94,${alpha*0.22})`;ctx.lineWidth=0.5;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
   for(let i=packets.length-1;i>=0;i--){const pk=packets[i];pk.t+=pk.speed;if(pk.t>=1){packets.splice(i,1);continue;}const a=nodes[pk.link.a],b=nodes[pk.link.b];const t=pk.fwd?pk.t:1-pk.t;const px=a.x+(b.x-a.x)*t,py=a.y+(b.y-a.y)*t;ctx.beginPath();ctx.arc(px,py,2.2,0,Math.PI*2);ctx.fillStyle=pk.color;ctx.fill();ctx.beginPath();ctx.arc(px,py,5.5,0,Math.PI*2);ctx.fillStyle=pk.color.replace('0.8','0.12').replace('0.85','0.12');ctx.fill();}
