@@ -9,10 +9,10 @@
   const $ = id => document.getElementById(id);
 
   const C = {
-    grid: 'rgba(255,77,94,0.07)',
-    body: '#ff4d5e',
-    head: '#ffdbe1',
-    eye: '#080506',
+    grid: 'rgba(255,92,176,0.07)',
+    body: '#ff5cb0',
+    head: '#ffdcef',
+    eye: '#0a050c',
     food: '#fbbf24',
   };
   const SPEEDS = [170, 120, 80];        // ms per steg ved start

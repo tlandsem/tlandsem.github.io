@@ -12,25 +12,25 @@
   <link rel="icon" type="image/png" href="static/images/favicon.png">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #12060a; }
+    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #14081a; }
     canvas { display: block; position: fixed; top: 0; left: 0; z-index: 0; }
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
-    .hamburger span { display: block; width: 24px; height: 2px; background: #ff4d5e; transition: 0.3s; }
-    nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; background: rgba(16,11,13,0.75); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,77,94,0.18); padding: 14px 40px; display: flex; align-items: center; justify-content: space-between; }
-    nav .logo { color: #ff4d5e; font-weight: 700; font-size: 16px; letter-spacing: 0.12em; text-decoration: none; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: #ff5cb0; transition: 0.3s; }
+    nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; background: rgba(16,10,18,0.75); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,92,176,0.18); padding: 14px 40px; display: flex; align-items: center; justify-content: space-between; }
+    nav .logo { color: #ff5cb0; font-weight: 700; font-size: 16px; letter-spacing: 0.12em; text-decoration: none; }
     nav ul { list-style: none; display: flex; gap: 32px; }
-    nav ul a { color: rgba(230,210,214,0.75); text-decoration: none; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
-    nav ul a:hover { color: #ff4d5e; }
-    nav ul a.active { color: #ff4d5e; border-bottom: 1.5px solid rgba(255,77,94,0.5); padding-bottom: 2px; }
-    @media (max-width: 768px) { .hamburger { display: flex; } nav ul { display: none; flex-direction: column; position: fixed; top: 52px; left: 0; width: 100%; background: rgba(16,11,13,0.95); padding: 20px; gap: 20px; border-bottom: 1px solid rgba(255,77,94,0.18); } nav ul.open { display: flex; } }
+    nav ul a { color: rgba(232,212,226,0.75); text-decoration: none; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
+    nav ul a:hover { color: #ff5cb0; }
+    nav ul a.active { color: #ff5cb0; border-bottom: 1.5px solid rgba(255,92,176,0.5); padding-bottom: 2px; }
+    @media (max-width: 768px) { .hamburger { display: flex; } nav ul { display: none; flex-direction: column; position: fixed; top: 52px; left: 0; width: 100%; background: rgba(16,10,18,0.95); padding: 20px; gap: 20px; border-bottom: 1px solid rgba(255,92,176,0.18); } nav ul.open { display: flex; } }
     .page-content { position: relative; z-index: 10; padding-top: 80px; }
-    .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(220,60,76,0.45); letter-spacing: 0.1em; z-index: 1; }
-    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(255,77,94,0.35); border-style: solid; z-index: 1; }
+    .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(225,70,150,0.45); letter-spacing: 0.1em; z-index: 1; }
+    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(255,92,176,0.35); border-style: solid; z-index: 1; }
     .corner.tl { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; }
     .corner.tr { top: 12px; right: 12px; border-width: 1.5px 1.5px 0 0; }
     .corner.bl { bottom: 12px; left: 12px; border-width: 0 0 1.5px 1.5px; }
     .corner.br { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; }
-    .hover-link:hover { color: #ff4d5e !important; }
+    .hover-link:hover { color: #ff5cb0 !important; }
   </style>
 </head>
 <body>
@@ -51,28 +51,28 @@
 </nav>
 <div class="page-content">
 <div style="max-width: 600px; margin: 60px auto; padding: 0 24px;">
-  <div style="background: rgba(255,255,255,0.75); border: 1px solid rgba(220,50,70,0.3); border-radius: 12px; padding: 40px; backdrop-filter: blur(8px);">
-    <h1 style="color: #7a1626; font-size: 22px; letter-spacing: 0.08em; margin-bottom: 24px;">// CONTACT</h1>
+  <div style="background: rgba(255,255,255,0.75); border: 1px solid rgba(220,60,150,0.3); border-radius: 12px; padding: 40px; backdrop-filter: blur(8px);">
+    <h1 style="color: #7a1652; font-size: 22px; letter-spacing: 0.08em; margin-bottom: 24px;">// CONTACT</h1>
     <form method="POST" action="https://formspree.io/f/xdalagwr">
       <!-- Spamfelle: skjult felt som bare roboter fyller ut. Formspree avviser innsendinger der det har innhold. -->
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none;">
-      <label style="display: block; color: #7a1626; font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px;">NAME</label>
-      <input type="text" name="navn" autocomplete="name" required style="width: 100%; padding: 10px 14px; margin-bottom: 20px; border: 1px solid rgba(220,50,70,0.3); border-radius: 8px; background: rgba(255,255,255,0.8); font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; color: #7a1626; outline: none;">
-      <label style="display: block; color: #7a1626; font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px;">E-MAIL</label>
-      <input type="email" name="epost" autocomplete="email" required style="width: 100%; padding: 10px 14px; margin-bottom: 20px; border: 1px solid rgba(220,50,70,0.3); border-radius: 8px; background: rgba(255,255,255,0.8); font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; color: #7a1626; outline: none;">
-      <label style="display: block; color: #7a1626; font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px;">MESSAGE</label>
-      <textarea name="melding" rows="6" required style="width: 100%; padding: 10px 14px; margin-bottom: 24px; border: 1px solid rgba(220,50,70,0.3); border-radius: 8px; background: rgba(255,255,255,0.8); font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; color: #7a1626; outline: none; resize: vertical;"></textarea>
-      <button type="submit" style="width: 100%; padding: 12px; background: rgba(220,50,70,0.15); border: 1px solid rgba(220,50,70,0.4); border-radius: 8px; color: #7a1626; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer;">SEND MESSAGE</button>
-      <p style="margin-top: 16px; color: #7a1626; opacity: 0.75; font-size: 13px; line-height: 1.6;">Messages are sent through Formspree, a third-party form service. Your name, email and message are only used to reply to you.</p>
+      <label style="display: block; color: #7a1652; font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px;">NAME</label>
+      <input type="text" name="navn" autocomplete="name" required style="width: 100%; padding: 10px 14px; margin-bottom: 20px; border: 1px solid rgba(220,60,150,0.3); border-radius: 8px; background: rgba(255,255,255,0.8); font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; color: #7a1652; outline: none;">
+      <label style="display: block; color: #7a1652; font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px;">E-MAIL</label>
+      <input type="email" name="epost" autocomplete="email" required style="width: 100%; padding: 10px 14px; margin-bottom: 20px; border: 1px solid rgba(220,60,150,0.3); border-radius: 8px; background: rgba(255,255,255,0.8); font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; color: #7a1652; outline: none;">
+      <label style="display: block; color: #7a1652; font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px;">MESSAGE</label>
+      <textarea name="melding" rows="6" required style="width: 100%; padding: 10px 14px; margin-bottom: 24px; border: 1px solid rgba(220,60,150,0.3); border-radius: 8px; background: rgba(255,255,255,0.8); font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; color: #7a1652; outline: none; resize: vertical;"></textarea>
+      <button type="submit" style="width: 100%; padding: 12px; background: rgba(220,60,150,0.15); border: 1px solid rgba(220,60,150,0.4); border-radius: 8px; color: #7a1652; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer;">SEND MESSAGE</button>
+      <p style="margin-top: 16px; color: #7a1652; opacity: 0.75; font-size: 13px; line-height: 1.6;">Messages are sent through Formspree, a third-party form service. Your name, email and message are only used to reply to you.</p>
     </form>
   </div>
 </div>
 </div>
-<footer style="position: relative; z-index: 10; text-align: center; padding: 24px; border-top: 1px solid rgba(255,77,94,0.1); margin-top: 40px;">
+<footer style="position: relative; z-index: 10; text-align: center; padding: 24px; border-top: 1px solid rgba(255,92,176,0.1); margin-top: 40px;">
   <div style="margin-bottom: 12px; display: flex; justify-content: center; gap: 28px;">
-    <a class="hover-link" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="color: rgba(255,77,94,0.55); font-size: 13px; letter-spacing: 0.1em; text-decoration: none; text-transform: uppercase;">LinkedIn</a>
+    <a class="hover-link" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="color: rgba(255,92,176,0.55); font-size: 13px; letter-spacing: 0.1em; text-decoration: none; text-transform: uppercase;">LinkedIn</a>
   </div>
-  <p style="color: rgba(255,77,94,0.25); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0;">© 2026 Trine Landsem · All rights reserved</p>
+  <p style="color: rgba(255,92,176,0.25); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0;">© 2026 Trine Landsem · All rights reserved</p>
 </footer>
 <script src="static/js/bg.js"></script>
 </body>
