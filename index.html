@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" href="static/images/favicon.png">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #14081a; }
+    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #08030a; }
     canvas { display: block; position: fixed; top: 0; left: 0; z-index: 0; }
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
     .hamburger span { display: block; width: 24px; height: 2px; background: #ff5cb0; transition: 0.3s; }
@@ -30,11 +30,6 @@
     }
     .page-content { position: relative; z-index: 10; padding-top: 80px; }
     .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(225,70,150,0.45); letter-spacing: 0.1em; z-index: 1; }
-    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(255,92,176,0.35); border-style: solid; z-index: 1; }
-    .corner.tl { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; }
-    .corner.tr { top: 12px; right: 12px; border-width: 1.5px 1.5px 0 0; }
-    .corner.bl { bottom: 12px; left: 12px; border-width: 0 0 1.5px 1.5px; }
-    .corner.br { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; }
     @media (max-width: 768px) {
       .hero-box h1 { font-size: clamp(14px, 5vw, 30px); white-space: nowrap; }
       .hero-box p { font-size: clamp(11px, 3vw, 18px); }
@@ -46,8 +41,6 @@
 </head>
 <body>
 <canvas id="c"></canvas>
-<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
-<div class="status" id="status">ONLINE</div>
 <nav>
   <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
   <a class="logo" href="index.html">[ Trine Landsem ]</a>

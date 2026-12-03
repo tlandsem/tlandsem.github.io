@@ -6,7 +6,7 @@
   <title>Trine Landsem - Updates</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; min-height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #14081a; color: #fff; }
+    html, body { width: 100%; min-height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #08030a; color: #fff; }
     canvas { display: block; position: fixed; top: 0; left: 0; z-index: 0; }
     
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
@@ -34,18 +34,13 @@
     .feed-item:hover { border-color: rgba(255,92,176,0.5); transform: translateY(-2px); }
 
     .feed-meta { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; font-size: 12px; letter-spacing: 0.05em; }
-    .tag { background: rgba(255,92,176,0.1); color: #ff5cb0; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; font-weight: 600; }
+    .tag { background: #34162e; color: #ff5cb0; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; font-weight: 600; }
     .date { color: rgba(242,228,238,0.45); }
 
     .feed-item h2 { color: #fff; font-size: 22px; margin-bottom: 12px; letter-spacing: 0.03em; }
     .feed-item p { color: rgba(242,228,238,0.75); font-size: 15px; line-height: 1.6; }
 
     .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(225,70,150,0.45); letter-spacing: 0.1em; z-index: 1; }
-    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(255,92,176,0.35); border-style: solid; z-index: 1; }
-    .corner.tl { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; }
-    .corner.tr { top: 12px; right: 12px; border-width: 1.5px 1.5px 0 0; }
-    .corner.bl { bottom: 12px; left: 12px; border-width: 0 0 1.5px 1.5px; }
-    .corner.br { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; }
     .credly-badge { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; }
     .credly-badge img { width: 150px; height: 150px; object-fit: contain; }
     .credly-badge span { color: #ff5cb0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
@@ -60,8 +55,6 @@
 <body>
 
 <canvas id="c"></canvas>
-<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
-<div class="status" id="status">ONLINE</div>
 
 <nav>
   <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>

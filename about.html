@@ -17,7 +17,7 @@
 
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #14081a; }
+    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #08030a; }
     canvas { display: block; position: fixed; top: 0; left: 0; z-index: 0; }
     
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
@@ -39,12 +39,7 @@
     .page-content { position: relative; z-index: 10; padding-top: 80px; }
     .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(225,70,150,0.45); letter-spacing: 0.1em; z-index: 1; }
     
-    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(255,92,176,0.35); border-style: solid; z-index: 1; }
-    .corner.tl { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; }
-    .corner.tr { top: 12px; right: 12px; border-width: 1.5px 1.5px 0 0; }
-    .corner.bl { bottom: 12px; left: 12px; border-width: 0 0 1.5px 1.5px; }
-    .corner.br { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; }
-    .hover-box:hover { background: rgba(255,92,176,0.14) !important; border-color: rgba(255,92,176,0.45) !important; }
+    .hover-box:hover { background: #3e1934 !important; border-color: rgba(255,92,176,0.45) !important; }
     .hover-link:hover { color: #ff5cb0 !important; }
     .about-h2 { color: #ff5cb0; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,92,176,0.15); }
     .about-p { color: rgba(242,228,238,0.85); line-height: 1.8; font-size: 15px; }
@@ -54,15 +49,13 @@
     .about-role { color: rgba(247,234,242,0.9); font-size: 15px; font-weight: 600; letter-spacing: 0.03em; }
     .about-org { color: rgba(255,92,176,0.7); font-size: 13px; margin-top: 2px; }
     .about-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .about-tag { background: rgba(255,92,176,0.08); border: 1px solid rgba(255,92,176,0.2); border-radius: 6px; color: rgba(255,92,176,0.8); font-size: 12px; letter-spacing: 0.06em; padding: 4px 12px; }
+    .about-tag { background: #30142c; border: 1px solid rgba(255,92,176,0.2); border-radius: 6px; color: rgba(255,92,176,0.8); font-size: 12px; letter-spacing: 0.06em; padding: 4px 12px; }
     @media (max-width: 600px) { .page-content > div > div { padding: 28px 20px !important; } }
   </style>
 </head>
 <body>
 
 <canvas id="c"></canvas>
-<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
-<div class="status" id="status">ONLINE</div>
 
 <nav>
   <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
@@ -120,7 +113,7 @@
       </div>
       
       <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,92,176,0.15); display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
-        <a class="hover-box" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 8px; background: rgba(255,92,176,0.07); border: 1px solid rgba(255,92,176,0.2); border-radius: 8px; padding: 10px 16px; text-decoration: none;">
+        <a class="hover-box" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 8px; background: #2e132a; border: 1px solid rgba(255,92,176,0.2); border-radius: 8px; padding: 10px 16px; text-decoration: none;">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff5cb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
           <span style="color: rgba(255,92,176,0.75); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;">LinkedIn</span>
         </a>

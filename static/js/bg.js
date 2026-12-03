@@ -18,8 +18,8 @@ function initNodes() {
 function spawnPacket() { if(links.length===0)return; const link=links[Math.floor(Math.random()*links.length)]; const isCritical=Math.random()<0.08; packets.push({link,t:0,speed:rand(0.002,0.006),fwd:Math.random()<0.5,color:isCritical?'rgba(255,110,200,0.85)':'rgba(255,92,176,0.8)'}); }
 let frame=0; const statusTexts=['ONLINE','FIREWALL: ACTIVE','ENCRYPTION: AES-256','PACKETS: 0 LOSS','TLS 1.3','THREAT LEVEL: LOW','NODES: SECURE']; let statusIdx=0;
 function draw() {
-  const W=canvas.width,H=canvas.height; const bgG=ctx.createRadialGradient(W/2,H*0.45,0,W/2,H*0.45,Math.max(W,H)*0.75); bgG.addColorStop(0,'#2e0b30'); bgG.addColorStop(0.55,'#19071c'); bgG.addColorStop(1,'#0a040d'); ctx.fillStyle=bgG; ctx.fillRect(0,0,W,H);
-  const gStep=50; ctx.strokeStyle='rgba(255,92,176,0.07)'; ctx.lineWidth=0.5;
+  const W=canvas.width,H=canvas.height; const bgG=ctx.createRadialGradient(W/2,H*0.45,0,W/2,H*0.45,Math.max(W,H)*0.75); bgG.addColorStop(0,'#1a0619'); bgG.addColorStop(0.55,'#0d040f'); bgG.addColorStop(1,'#050207'); ctx.fillStyle=bgG; ctx.fillRect(0,0,W,H);
+  const gStep=50; ctx.strokeStyle='rgba(255,92,176,0.045)'; ctx.lineWidth=0.5;
   for(let x=0;x<W;x+=gStep){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
   for(let y=0;y<H;y+=gStep){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
   const vg=ctx.createRadialGradient(W/2,H/2,H*0.2,W/2,H/2,H*0.85); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(8,0,10,0.5)'); ctx.fillStyle=vg; ctx.fillRect(0,0,W,H);
@@ -29,7 +29,7 @@ function draw() {
   const t=frame*0.012;
   for(const n of nodes){n.x+=n.vx;n.y+=n.vy;if(n.x<10||n.x>W-10)n.vx*=-1;if(n.y<10||n.y>H-10)n.vy*=-1;const pulse=0.5+0.5*Math.sin(t+n.pulseT);const r=n.type==='hub'?n.r*1.8:n.r;if(n.type==='hub'){ctx.beginPath();ctx.arc(n.x,n.y,r+7+pulse*5,0,Math.PI*2);ctx.fillStyle=`rgba(255,92,176,${0.04+pulse*0.05})`;ctx.fill();}ctx.beginPath();ctx.arc(n.x,n.y,r,0,Math.PI*2);ctx.fillStyle=n.type==='hub'?`rgba(255,92,176,${0.75+pulse*0.2})`:`rgba(230,70,155,${0.35+pulse*0.25})`;ctx.fill();if(n.type==='hub'){ctx.beginPath();ctx.arc(n.x,n.y,r*0.35,0,Math.PI*2);ctx.fillStyle='rgba(255,220,240,0.8)';ctx.fill();}}
   if(frame%38===0)spawnPacket();
-  if(frame%200===0){statusIdx=(statusIdx+1)%statusTexts.length;document.getElementById('status').textContent=statusTexts[statusIdx];}
+  if(frame%200===0){statusIdx=(statusIdx+1)%statusTexts.length;const st=document.getElementById('status');if(st)st.textContent=statusTexts[statusIdx];}
   frame++;requestAnimationFrame(draw);
 }
 initNodes();draw();
