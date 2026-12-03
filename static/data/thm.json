@@ -1,8 +1,8 @@
 {
   "username": "novaninja",
   "level": 9,
-  "rank": 145615,
-  "completedRoomsNumber": 89,
+  "rank": 133270,
+  "completedRoomsNumber": 97,
   "badgesNumber": 17,
   "badges": [
     {
@@ -200,19 +200,6 @@
       ]
     },
     {
-      "title": "Packets & Frames",
-      "code": "packetsframes",
-      "difficulty": "info",
-      "tags": [
-        "Windows",
-        "Linux",
-        "MacOs",
-        "Security analysis",
-        "Network security engineering",
-        "Network monitoring"
-      ]
-    },
-    {
       "title": "Walking An Application",
       "code": "walkinganapplication",
       "difficulty": "easy",
@@ -251,15 +238,6 @@
         "Static malware analysis",
         "Email analysis",
         "Dynamic malware analysis"
-      ]
-    },
-    {
-      "title": "Junior Security Analyst Intro",
-      "code": "jrsecanalystintrouxo",
-      "difficulty": "easy",
-      "tags": [
-        "Security analysis",
-        "Security operations"
       ]
     },
     {
@@ -644,6 +622,18 @@
       "tags": []
     },
     {
+      "title": "Security Analyst Intro",
+      "code": "securityanalystintroda",
+      "difficulty": "easy",
+      "tags": []
+    },
+    {
+      "title": "Careers in Cyber",
+      "code": "careersincybersnwtz",
+      "difficulty": "easy",
+      "tags": []
+    },
+    {
       "title": "Crack the hash",
       "code": "crackthehash",
       "difficulty": "easy",
@@ -799,6 +789,19 @@
       ]
     },
     {
+      "title": "Packets & Frames",
+      "code": "packetsframes",
+      "difficulty": "info",
+      "tags": [
+        "Windows",
+        "Linux",
+        "MacOs",
+        "Security analysis",
+        "Network security engineering",
+        "Network monitoring"
+      ]
+    },
+    {
       "title": "Extending Your Network",
       "code": "extendingyournetwork",
       "difficulty": "info",
@@ -948,6 +951,18 @@
       ]
     },
     {
+      "title": "Incident Response Fundamentals",
+      "code": "incidentresponsefundamentals",
+      "difficulty": "easy",
+      "tags": [
+        "Windows",
+        "Splunk",
+        "Incident response",
+        "Incident handling",
+        "Incident management"
+      ]
+    },
+    {
       "title": "Hashing Basics",
       "code": "hashingbasics",
       "difficulty": "easy",
@@ -958,6 +973,24 @@
         "Password cracking",
         "Hash cracking",
         "Cryptography"
+      ]
+    },
+    {
+      "title": "Windows PowerShell",
+      "code": "windowspowershell",
+      "difficulty": "easy",
+      "tags": [
+        "Windows",
+        "PowerShell"
+      ]
+    },
+    {
+      "title": "Linux Shells",
+      "code": "linuxshells",
+      "difficulty": "easy",
+      "tags": [
+        "Linux",
+        "Automation"
       ]
     },
     {
@@ -1079,7 +1112,43 @@
       "tags": [
         "Artificial intelligence"
       ]
+    },
+    {
+      "title": "Key Under the Mat",
+      "code": "passwordsecurity-aoc2026-vo0cxhha12",
+      "difficulty": "easy",
+      "tags": [
+        "Password attacks"
+      ]
+    },
+    {
+      "title": "Gone Phishing",
+      "code": "phishing-aoc2026-o2380uhfet",
+      "difficulty": "easy",
+      "tags": [
+        "Artificial intelligence",
+        "Run",
+        "None",
+        "Security operations",
+        "Phishing",
+        "Social engineering"
+      ]
+    },
+    {
+      "title": "Who's Home?",
+      "code": "useraccounts-aoc2026-cynuneio91",
+      "difficulty": "easy",
+      "tags": [
+        "Windows",
+        "Windows Event Viewer"
+      ]
+    },
+    {
+      "title": "Snow Trail",
+      "code": "snowtrail",
+      "difficulty": "medium",
+      "tags": []
     }
   ],
-  "updated": "2026-11-26"
+  "updated": "2026-12-03"
 }
