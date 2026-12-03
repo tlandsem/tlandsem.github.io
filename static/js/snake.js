@@ -9,11 +9,11 @@
   const $ = id => document.getElementById(id);
 
   const C = {
-    grid: 'rgba(0,200,160,0.07)',
-    body: '#00e5b3',
-    head: '#c8fff0',
-    eye: '#050a0e',
-    food: '#ff5064',
+    grid: 'rgba(255,77,94,0.07)',
+    body: '#ff4d5e',
+    head: '#ffdbe1',
+    eye: '#080506',
+    food: '#fbbf24',
   };
   const SPEEDS = [170, 120, 80];        // ms per steg ved start
   const DIRS = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] };

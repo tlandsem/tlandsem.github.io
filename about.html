@@ -17,44 +17,44 @@
 
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #080d12; }
+    html, body { width: 100%; height: 100%; font-family: 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', sans-serif; background: #0d0a0c; }
     canvas { display: block; position: fixed; top: 0; left: 0; z-index: 0; }
     
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
-    .hamburger span { display: block; width: 24px; height: 2px; background: #00e5b3; transition: 0.3s; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: #ff4d5e; transition: 0.3s; }
     
-    nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; background: rgba(10,15,20,0.75); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,200,160,0.18); padding: 14px 40px; display: flex; align-items: center; justify-content: space-between; }
-    nav .logo { color: #00e5b3; font-weight: 700; font-size: 16px; letter-spacing: 0.12em; text-decoration: none; text-shadow: 0 0 18px rgba(0,220,180,0.35); }
+    nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; background: rgba(16,11,13,0.75); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,77,94,0.18); padding: 14px 40px; display: flex; align-items: center; justify-content: space-between; }
+    nav .logo { color: #ff4d5e; font-weight: 700; font-size: 16px; letter-spacing: 0.12em; text-decoration: none; text-shadow: 0 0 18px rgba(255,77,94,0.35); }
     nav ul { list-style: none; display: flex; gap: 32px; }
-    nav ul a { color: rgba(160,220,210,0.75); text-decoration: none; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
-    nav ul a:hover { color: #00e5b3; }
-    nav ul a.active { color: #00e5b3; border-bottom: 1.5px solid rgba(0,220,180,0.5); padding-bottom: 2px; }
+    nav ul a { color: rgba(230,210,214,0.75); text-decoration: none; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
+    nav ul a:hover { color: #ff4d5e; }
+    nav ul a.active { color: #ff4d5e; border-bottom: 1.5px solid rgba(255,77,94,0.5); padding-bottom: 2px; }
     
     @media (max-width: 768px) {
       .hamburger { display: flex; }
-      nav ul { display: none; flex-direction: column; position: fixed; top: 52px; left: 0; width: 100%; background: rgba(10,15,20,0.95); padding: 20px; gap: 20px; border-bottom: 1px solid rgba(0,200,160,0.18); }
+      nav ul { display: none; flex-direction: column; position: fixed; top: 52px; left: 0; width: 100%; background: rgba(16,11,13,0.95); padding: 20px; gap: 20px; border-bottom: 1px solid rgba(255,77,94,0.18); }
       nav ul.open { display: flex; }
     }
     
     .page-content { position: relative; z-index: 10; padding-top: 80px; }
-    .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(0,180,140,0.45); letter-spacing: 0.1em; z-index: 1; }
+    .status { position: fixed; bottom: 18px; right: 24px; font-size: 11px; color: rgba(220,60,76,0.45); letter-spacing: 0.1em; z-index: 1; }
     
-    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(0,200,160,0.35); border-style: solid; z-index: 1; }
+    .corner { position: fixed; width: 18px; height: 18px; border-color: rgba(255,77,94,0.35); border-style: solid; z-index: 1; }
     .corner.tl { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; }
     .corner.tr { top: 12px; right: 12px; border-width: 1.5px 1.5px 0 0; }
     .corner.bl { bottom: 12px; left: 12px; border-width: 0 0 1.5px 1.5px; }
     .corner.br { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; }
-    .hover-box:hover { background: rgba(0,200,160,0.14) !important; border-color: rgba(0,200,160,0.45) !important; }
-    .hover-link:hover { color: #00e5b3 !important; }
-    .about-h2 { color: #00e5b3; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(0,200,160,0.15); }
-    .about-p { color: rgba(200,240,230,0.85); line-height: 1.8; font-size: 15px; }
-    .about-note { font-size: 13px; margin-top: 14px; color: rgba(180,220,210,0.65); }
-    .about-note a { color: #00e5b3; }
+    .hover-box:hover { background: rgba(255,77,94,0.14) !important; border-color: rgba(255,77,94,0.45) !important; }
+    .hover-link:hover { color: #ff4d5e !important; }
+    .about-h2 { color: #ff4d5e; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,77,94,0.15); }
+    .about-p { color: rgba(240,226,229,0.85); line-height: 1.8; font-size: 15px; }
+    .about-note { font-size: 13px; margin-top: 14px; color: rgba(225,205,210,0.65); }
+    .about-note a { color: #ff4d5e; }
     .about-item { margin-bottom: 14px; }
-    .about-role { color: rgba(220,245,238,0.9); font-size: 15px; font-weight: 600; letter-spacing: 0.03em; }
-    .about-org { color: rgba(0,200,160,0.7); font-size: 13px; margin-top: 2px; }
+    .about-role { color: rgba(245,232,235,0.9); font-size: 15px; font-weight: 600; letter-spacing: 0.03em; }
+    .about-org { color: rgba(255,77,94,0.7); font-size: 13px; margin-top: 2px; }
     .about-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .about-tag { background: rgba(0,200,160,0.08); border: 1px solid rgba(0,200,160,0.2); border-radius: 6px; color: rgba(0,210,170,0.8); font-size: 12px; letter-spacing: 0.06em; padding: 4px 12px; }
+    .about-tag { background: rgba(255,77,94,0.08); border: 1px solid rgba(255,77,94,0.2); border-radius: 6px; color: rgba(255,77,94,0.8); font-size: 12px; letter-spacing: 0.06em; padding: 4px 12px; }
     @media (max-width: 600px) { .page-content > div > div { padding: 28px 20px !important; } }
   </style>
 </head>
@@ -79,10 +79,10 @@
 
 <div class="page-content">
   <div style="max-width: 700px; margin: 60px auto; padding: 0 24px;">
-    <div style="background: rgba(8,20,30,0.75); border: 1px solid rgba(0,200,160,0.2); border-radius: 12px; padding: 40px; backdrop-filter: blur(8px);">
-      <img src="static/images/profilbilde.png" alt="Trine Landsem" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(0,200,160,0.4); display: block; margin: 0 auto 28px;">
-      <h1 style="color: #00e5b3; font-size: 22px; letter-spacing: 0.08em; margin-bottom: 16px;">// ABOUT ME</h1>
-      <p style="color: rgba(200,240,230,0.85); line-height: 1.8; font-size: 15px;">
+    <div style="background: rgba(26,12,16,0.75); border: 1px solid rgba(255,77,94,0.2); border-radius: 12px; padding: 40px; backdrop-filter: blur(8px);">
+      <img src="static/images/profilbilde.png" alt="Trine Landsem" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,77,94,0.4); display: block; margin: 0 auto 28px;">
+      <h1 style="color: #ff4d5e; font-size: 22px; letter-spacing: 0.08em; margin-bottom: 16px;">// ABOUT ME</h1>
+      <p style="color: rgba(240,226,229,0.85); line-height: 1.8; font-size: 15px;">
         I hold a bachelor's degree in early childhood education, with a specialization in nature and outdoor education, from Queen Maud University College of Early Childhood Education. I've worked for several years as a preschool teacher and pedagogical leader. In recent years, I've also been responsible for the kindergarten's health, safety and environment (HSE) work, including ICT security.
         <br><br>
         I've always cared about doing things thoroughly and about protecting people's privacy and security. Technology and ICT have interested me for many years, and that interest led me to study cybersecurity, which I'm now pursuing with real enthusiasm.
@@ -91,7 +91,7 @@
         <br><br>
         I build and maintain this website myself as a hobby. It's where I practice web development and security, using what I learn through both work and study.
         <br><br>
-        If you have any questions or would like to get in touch, please use the <a href="contact.html" style="color: #00e5b3;">contact form</a> on this website.
+        If you have any questions or would like to get in touch, please use the <a href="contact.html" style="color: #ff4d5e;">contact form</a> on this website.
       </p>
 
       <h2 class="about-h2">// Experience</h2>
@@ -119,20 +119,20 @@
         <span class="about-tag">Norwegian</span><span class="about-tag">English</span><span class="about-tag">Norwegian Sign Language</span>
       </div>
       
-      <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(0,200,160,0.15); display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
-        <a class="hover-box" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 8px; background: rgba(0,200,160,0.07); border: 1px solid rgba(0,200,160,0.2); border-radius: 8px; padding: 10px 16px; text-decoration: none;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00e5b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          <span style="color: rgba(0,200,160,0.75); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;">LinkedIn</span>
+      <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,77,94,0.15); display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+        <a class="hover-box" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 8px; background: rgba(255,77,94,0.07); border: 1px solid rgba(255,77,94,0.2); border-radius: 8px; padding: 10px 16px; text-decoration: none;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4d5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <span style="color: rgba(255,77,94,0.75); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;">LinkedIn</span>
         </a>
       </div>
     </div>
   </div>
 
-  <footer style="position: relative; z-index: 10; text-align: center; padding: 24px; border-top: 1px solid rgba(0,200,160,0.1); margin-top: 40px;">
+  <footer style="position: relative; z-index: 10; text-align: center; padding: 24px; border-top: 1px solid rgba(255,77,94,0.1); margin-top: 40px;">
     <div style="margin-bottom: 12px; display: flex; justify-content: center; gap: 28px;">
-      <a class="hover-link" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="color: rgba(0,200,160,0.55); font-size: 13px; letter-spacing: 0.1em; text-decoration: none; text-transform: uppercase;">LinkedIn</a>
+      <a class="hover-link" href="https://www.linkedin.com/in/trinelandsem" target="_blank" rel="noopener" style="color: rgba(255,77,94,0.55); font-size: 13px; letter-spacing: 0.1em; text-decoration: none; text-transform: uppercase;">LinkedIn</a>
     </div>
-    <p style="color: rgba(0,200,160,0.25); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0;">© 2026 Trine Landsem · All rights reserved</p>
+    <p style="color: rgba(255,77,94,0.25); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0;">© 2026 Trine Landsem · All rights reserved</p>
   </footer>
 </div>
 
