@@ -52,6 +52,10 @@
     .cert-link span { color: #ff5cb0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
     .cert-link:hover span { text-decoration: underline; }
     .hover-link:hover { color: #ff5cb0 !important; }
+    .subnav { display: flex; gap: 10px; margin-bottom: 36px; flex-wrap: wrap; }
+    .subnav a { color: rgba(232,212,226,0.7); text-decoration: none; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding: 8px 18px; border: 1px solid rgba(255,92,176,0.25); border-radius: 20px; transition: color 0.2s, border-color 0.2s, background 0.2s; }
+    .subnav a:hover { color: #ff5cb0; border-color: rgba(255,92,176,0.5); }
+    .subnav a.active { background: #34162e; color: #ff5cb0; border-color: rgba(255,92,176,0.6); }
   </style>
 </head>
 <body>
@@ -72,7 +76,11 @@
 </nav>
 
 <div class="page-content">
-  <h1 class="page-title">// Latest Updates</h1>
+  <h1 class="page-title">// Updates</h1>
+  <div class="subnav">
+    <a href="news.html" class="active">General</a>
+    <a href="monthly.html">Monthly Log</a>
+  </div>
   
   <div class="feed-container">
 
@@ -171,6 +179,7 @@
 </article>
     
   </div>
+
 </div>
 
 <footer style="position: relative; z-index: 10; text-align: center; padding: 24px; border-top: 1px solid rgba(255,92,176,0.1); margin-top: 40px;">
