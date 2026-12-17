@@ -1,8 +1,8 @@
 {
   "username": "novaninja",
   "level": 9,
-  "rank": 133270,
-  "completedRoomsNumber": 97,
+  "rank": 129783,
+  "completedRoomsNumber": 106,
   "badgesNumber": 17,
   "badges": [
     {
@@ -137,16 +137,6 @@
         "Penetration testing",
         "Red teaming",
         "Vulnerability analysis"
-      ]
-    },
-    {
-      "title": "Linux Fundamentals Part 2",
-      "code": "linuxfundamentalspart2",
-      "difficulty": "info",
-      "tags": [
-        "Linux",
-        "Penetration testing",
-        "File system navigation"
       ]
     },
     {
@@ -532,14 +522,6 @@
       ]
     },
     {
-      "title": "Inside a Computer System",
-      "code": "insideacomputer",
-      "difficulty": "easy",
-      "tags": [
-        "N/A"
-      ]
-    },
-    {
       "title": "Computer Types",
       "code": "computertypes",
       "difficulty": "easy",
@@ -622,10 +604,26 @@
       "tags": []
     },
     {
+      "title": "Cold Boot",
+      "code": "insideacomputerQwe",
+      "difficulty": "easy",
+      "tags": []
+    },
+    {
       "title": "Security Analyst Intro",
       "code": "securityanalystintroda",
       "difficulty": "easy",
       "tags": []
+    },
+    {
+      "title": "Linux Fundamentals Part 2",
+      "code": "linuxfundamentalspart2vm",
+      "difficulty": "info",
+      "tags": [
+        "Linux",
+        "Penetration testing",
+        "File system navigation"
+      ]
     },
     {
       "title": "Careers in Cyber",
@@ -1114,6 +1112,21 @@
       ]
     },
     {
+      "title": "Open House",
+      "code": "osint-aoc2026-ux3m6ejgdy",
+      "difficulty": "easy",
+      "tags": []
+    },
+    {
+      "title": "hLLM Alone",
+      "code": "llmfundamentals-aoc2026-2plxn2049t",
+      "difficulty": "easy",
+      "tags": [
+        "Security analysis",
+        "Research"
+      ]
+    },
+    {
       "title": "Key Under the Mat",
       "code": "passwordsecurity-aoc2026-vo0cxhha12",
       "difficulty": "easy",
@@ -1135,6 +1148,16 @@
       ]
     },
     {
+      "title": "/home Alone",
+      "code": "linuxcli-aoc2026-h0bct7wopg",
+      "difficulty": "easy",
+      "tags": [
+        "Linux",
+        "Reverse/Bind Shell",
+        "Reconnaissance"
+      ]
+    },
+    {
       "title": "Who's Home?",
       "code": "useraccounts-aoc2026-cynuneio91",
       "difficulty": "easy",
@@ -1148,7 +1171,61 @@
       "code": "snowtrail",
       "difficulty": "medium",
       "tags": []
+    },
+    {
+      "title": "Next Door Neighbour",
+      "code": "idor-aoc2026-n8fbmwsa5v",
+      "difficulty": "easy",
+      "tags": []
+    },
+    {
+      "title": "Say the Magic Words",
+      "code": "promptinjection-aoc2026-t66h53dwa0",
+      "difficulty": "easy",
+      "tags": []
+    },
+    {
+      "title": "Last Cookie Standing",
+      "code": "raceconditions-aoc2026-k7m4qz9x2p",
+      "difficulty": "easy",
+      "tags": [
+        "Artificial intelligence",
+        "Python",
+        "Web application security"
+      ]
+    },
+    {
+      "title": "Behind Every Door",
+      "code": "directorybruteforcing-aoc2026-x8fj2k4rqp",
+      "difficulty": "easy",
+      "tags": [
+        "Web",
+        "Gobuster",
+        "Vulnerability analysis",
+        "Reconnaissance",
+        "Web application security"
+      ]
+    },
+    {
+      "title": "Let Myself In",
+      "code": "sqli-aoc2026-doaxahxvpp",
+      "difficulty": "easy",
+      "tags": [
+        "Web",
+        "Burp Suite",
+        "Application security engineering",
+        "SQL injection",
+        "Web application security"
+      ]
+    },
+    {
+      "title": "Home (Page) Alone",
+      "code": "webbasics-aoc2026-hap1rzb4an",
+      "difficulty": "easy",
+      "tags": [
+        "Web"
+      ]
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-17"
 }
